@@ -1,7 +1,19 @@
-## Internship
+<h2 id="internship">Internship</h2>
 
-<ul style="margin:0 0 5px;">
-  <li><a><autocolor>AliStar Intern, RL Infra Team @ Tongyi Qwen, Jun. 2026 - Aug. 2026 </autocolor></a></li>
-  <li><a><autocolor>Research Intern, System Group @ StepFun, Aug. 2024 - Jan. 2026 </autocolor></a></li>
-  <li><a><autocolor>Research Intern, Network Research Group @ MSRA, Oct. 2021 - Mar. 2022 </autocolor></a></li>
-</ul>
+<div class="experience-list">
+  <div class="experience-entry">
+    <img src="{{ '/assets/img/logo-qwen.svg' | relative_url }}" alt="" width="56" height="56">
+    <div><strong>Tongyi Qwen</strong><p>AliStar Intern, RL Infrastructure Team</p></div>
+    <span class="entry-date">Jun 2026 – Aug 2026</span>
+  </div>
+  <div class="experience-entry">
+    <img class="stepfun-logo" src="{{ '/assets/img/logo-stepfun.jpg' | relative_url }}" alt="" width="54" height="54">
+    <div><strong>StepFun</strong><p>Research Intern, System Group</p></div>
+    <span class="entry-date">Aug 2024 – Jan 2026</span>
+  </div>
+  <div class="experience-entry">
+    <img class="microsoft-logo" src="{{ '/assets/img/logo-microsoft.png' | relative_url }}" alt="" width="54" height="54">
+    <div><strong>Microsoft Research Asia</strong><p>Research Intern, Network Research Group</p></div>
+    <span class="entry-date">Oct 2021 – Mar 2022</span>
+  </div>
+</div>

@@ -1,0 +1,28 @@
+{% assign paper = include.paper %}
+{% assign primary_link = paper.pdf | default: paper.arxiv | default: paper.page %}
+<li class="paper-entry" data-selected="{{ paper.selected | default: false }}">
+  <div class="paper-venue">{{ paper.conference_short }}</div>
+  <div class="paper-details">
+    <h4 class="paper-title">
+      {% if primary_link %}<a href="{{ primary_link }}">{{ paper.title }}</a>{% else %}{{ paper.title }}{% endif %}
+    </h4>
+    <p class="paper-authors">{{ paper.authors }}</p>
+    <p class="paper-conference">{{ paper.conference }}</p>
+    <div class="paper-links">
+      {% if paper.pdf %}<a href="{{ paper.pdf }}">Paper</a>{% endif %}
+      {% if paper.arxiv %}<a href="{{ paper.arxiv }}">arXiv</a>{% endif %}
+      {% if paper.code %}<a href="{{ paper.code }}">Code</a>{% endif %}
+      {% if paper.page %}<a href="{{ paper.page }}">Project Page</a>{% endif %}
+      {% if paper.bibtex %}<a href="{{ paper.bibtex }}">BibTeX</a>{% endif %}
+      {% if paper.notes %}<span class="paper-note">{{ paper.notes }}</span>{% endif %}
+      {% if paper.others %}{{ paper.others }}{% endif %}
+    </div>
+    {% if paper.available or paper.functional or paper.reproduced %}
+      <div class="artifact-status" aria-label="Artifact evaluation">
+        {% if paper.available %}<img src="{{ '/assets/img/artifacts_available.png' | relative_url }}" alt="Artifact available" title="Artifact available">{% endif %}
+        {% if paper.functional %}<img src="{{ '/assets/img/artifacts_evaluated_functional_v1_1.png' | relative_url }}" alt="Artifact functional" title="Artifact functional">{% endif %}
+        {% if paper.reproduced %}<img src="{{ '/assets/img/results_reproduced_v1_1.png' | relative_url }}" alt="Results reproduced" title="Results reproduced">{% endif %}
+      </div>
+    {% endif %}
+  </div>
+</li>

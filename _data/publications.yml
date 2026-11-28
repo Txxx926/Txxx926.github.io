@@ -1,41 +1,63 @@
 main:
-  - title: "Libra: Efficient Resource Management for Agentic RL Post-Training"
-    authors: "Kaiwen Chen, <u><strong>Xin Tan</strong></u>, Jingzong Li, Hong Xu"
-    conference: "Arxiv preprint, 2026."
-    arxiv: https://arxiv.org/pdf/2606.03077
-    conference_short: Arxiv'26
+  - title: "Affix Cache for Diffusion Large Language Models"
+    authors: "Kaihua Liang, An Zhong, <u><strong>Xin Tan</strong></u>, Zafar Ayyub Qazi, Hong Xu, Jian Weng, Marco Canini"
+    conference: "arXiv preprint, 2026."
+    arxiv: https://arxiv.org/abs/2608.26140
+    conference_short: ArXiv'26
+    year: 2026
     type: conference
     preprint: true
+    selected: true
+
+  - title: "Libra: Efficient Resource Management for Agentic RL Post-Training"
+    authors: "Kaiwen Chen, <u><strong>Xin Tan</strong></u>, Jingzong Li, Hong Xu"
+    conference: "arXiv preprint, 2026."
+    arxiv: https://arxiv.org/pdf/2606.03077
+    conference_short: ArXiv'26
+    year: 2026
+    type: conference
+    preprint: true
+    selected: true
     
   - title: "Frontier: Towards Comprehensive and Accurate LLM Inference Simulation"
     authors: "Yicheng Feng, <u><strong>Xin Tan</strong></u>, Yangtao Deng, Yimin Jiang, Yibo Zhu, Hong Xu"
-    conference: "Arxiv preprint, 2026."
+    conference: "arXiv preprint, 2026."
     arxiv: https://arxiv.org/abs/2605.21312
-    conference_short: Arxiv'26
+    conference_short: ArXiv'26
+    year: 2026
     type: conference
     code: https://github.com/NetX-lab/Frontier
     preprint: true
+    selected: true
     
   - title: "Dynamic Compute and Network Orchestration for Disaggregated RL"
+    first_author: true
+    selected: true
     authors: "<u><strong>Xin Tan</strong></u>, Yicheng Feng, Yu Zhou, Yimin Jiang, Yibo Zhu, Hong Xu"
     conference: "ACM Special Interest Group on Data Communication <strong>(SIGCOMM)</strong>, Research Track, 2026."
     arxiv: https://arxiv.org/abs/2601.01209
     conference_short: SIGCOMM'26
+    year: 2026
     type: conference
 
   - title: "DSV: Exploiting Dynamic Sparsity to Accelerate Large-Scale Video DiT Training"
+    first_author: true
+    selected: true
     authors: "<u><strong>Xin Tan</strong></u>, Yuetao Chen, Yimin Jiang, Xing Chen, Kun Yan, Nan Duan, Yibo Zhu, Daxin Jiang, Hong Xu"
     conference: "ACM International Conference on Architectural Support for Programming Languages and Operating Systems  <strong>(ASPLOS)</strong>, 2026."
     pdf: https://dl.acm.org/doi/10.1145/3760250.3762216
     arxiv: https://arxiv.org/abs/2502.07590
     image: ./assets/img/dsv.png
     conference_short: ASPLOS'26
+    year: 2026
     available: true
     functional: true
     reproduced: true
     type: conference
     
   - title: "Towards End-to-End Optimization of LLM-based Applications with Ayo"
+    first_author: true
+    selected: true
     authors: "<u><strong>Xin Tan</strong></u>, Yimin Jiang, Yitao Yang, Hong Xu"
     conference: "ACM International Conference on Architectural Support for Programming Languages and Operating Systems  <strong>(ASPLOS)</strong>, 2025."
     pdf: https://dl.acm.org/doi/10.1145/3676641.3716278
@@ -43,22 +65,29 @@ main:
     code: https://github.com/NetX-lab/Ayo
     image: ./assets/img/ayo.png
     conference_short: ASPLOS'25
+    year: 2025
     type: conference
 
   - title: "RFabric: A Reconfigurable Network for the Rhythms of Disaggregated RL"
+    first_author: true
+    selected: true
     authors: "<u><strong>Xin Tan</strong></u>, Yicheng Feng, Yu Zhou, Yimin Jiang, Yibo Zhu, Hong Xu"
     conference: "The 1st Frontier AI Systems Workshop (<strong>FAISys</strong>), 2025"
     image: ./assets/img/rfabric.png
     conference_short: FAISys'25
+    year: 2025
     type: workshop
     pdf: https://www.dropbox.com/scl/fo/oylca94tenkqrp3jb0syw/AGMkRE0OpPyCOsJGK6o-MsM?e=2&preview=faisys25-final16.pdf&rlkey=0wage9ssu9mxelrmly2k2uefl&dl=0
 
   - title: "Arlo: Serving Transformer-based Language Models with Dynamic Input Lengths"
+    first_author: true
+    selected: true
     authors: "<u><strong>Xin Tan</strong></u>, Jiamin Li, Yitao Yang, Jingzong Li, Hong Xu"
     conference: "ACM International Conference on Parallel Processing <strong>(ICPP)</strong>, 2024."
     pdf: https://dl.acm.org/doi/pdf/10.1145/3673038.3673124
     image: ./assets/img/arlo.png
     conference_short: ICPP'24
+    year: 2024
     type: conference
 
   - title: "FOCUS: DLLMs Know How to Tame Their Compute Bound"
@@ -66,6 +95,8 @@ main:
     conference: "Forty-third International Conference on Machine Learning (<strong>ICML</strong>), 2026"
     arxiv: https://arxiv.org/abs/2601.23278
     conference_short: ICML'26
+    selected: true
+    year: 2026
     code: https://github.com/sands-lab/FOCUS
     type: conference
 
@@ -75,6 +106,7 @@ main:
     conference: "IEEE/ACM International Symposium on Quality of Service (<strong>IWQoS</strong>), 2026"
     arxiv: https://arxiv.org/abs/2507.21433?
     conference_short: IWQoS'26
+    year: 2026
     type: conference
 
 
@@ -84,6 +116,7 @@ main:
     arxiv: https://www.arxiv.org/abs/2508.03148
     image: ./assets/img/froniter.png
     conference_short: SOSP PACMI'25
+    year: 2025
     type: workshop
     
 

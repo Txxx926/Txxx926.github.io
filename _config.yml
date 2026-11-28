@@ -1,14 +1,15 @@
 # Basic Information 
-title: Xin Tan (谭昕)
+title: Xin Tan | 谭昕
 position: Ph.D.
 affiliation: CSE, CUHK
+affiliation_link: https://www.cse.cuhk.edu.hk/
 email: re.tanxin13 [at] gmail [dot] com
 
 # Search Engine Optimization (SEO)
 # The following information is used to improve the website traffic from search engines, e.g., Google.
-keywords: minimal light
-description: The Minimal Light is a simple and elegant jekyll theme for academic personal homepage.
-canonical: https://minimal-light-theme.yliu.me/
+keywords: Xin Tan, 谭昕, MLSys, resource scheduling, LLM inference, distributed training
+description: Xin Tan’s academic homepage, research in machine learning systems, publications, and professional experience.
+canonical: https://txxx926.github.io/
 
 # Links 
 # If you don't need one of them, you may delete the corresponding line.
@@ -21,9 +22,9 @@ linkedin: https://www.linkedin.com/in/xin-tan-ab2279300/
 
 # Images (e.g., your profile picture and your website's favicon) 
 # "favicon" and "favicon_dark" are used for the light and dark modes, respectively. 
-avatar: ./assets/img/avatar.jpg
-favicon: ./assets/img/favicon.png
-favicon_dark: ./assets/img/favicon-dark.png
+avatar: assets/img/avatar.jpg
+favicon: assets/img/favicon.png
+favicon_dark: assets/img/favicon-dark.png
 
 # Footnote
 # You may use the option to disable the footnote, "Powered by Jekyll and Minimal Light theme."
