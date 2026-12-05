@@ -1,9 +1,9 @@
-<h2 id="internship">Internship</h2>
+<h2 id="internship">Professional Experience</h2>
 
 <div class="experience-list">
   <div class="experience-entry">
     <img src="{{ '/assets/img/logo-qwen.svg' | relative_url }}" alt="" width="56" height="56">
-    <div><strong>Tongyi Qwen</strong><p>AliStar Intern, RL Infrastructure Team</p></div>
+    <div><strong>Tongyi Qwen</strong><p>Intern, RL Infrastructure Team (<strong>AliStar</strong> Program)</p></div>
     <span class="entry-date">Jun 2026 – Aug 2026</span>
   </div>
   <div class="experience-entry">
