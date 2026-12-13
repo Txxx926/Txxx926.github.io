@@ -75,27 +75,49 @@
   </main>
 
   <footer class="site-footer container">
-    <span>© {{ site.time | date: '%Y' }} {{ site.title }}</span>
+    <div class="footer-meta">
+      <span>© {{ site.time | date: '%Y' }} {{ site.title }}</span>
+      <span class="footer-updated">Last updated: <time datetime="{{ site.time | date: '%Y-%m' }}">{{ site.time | date: '%B %Y' }}</time></span>
+    </div>
     {% if site.enable_footnote %}<span>Built with <a href="https://jekyllrb.com/">Jekyll</a>.</span>{% endif %}
     <a class="visitor-counter" href="https://info.flagcounter.com/OELr">
       <img src="https://s05.flagcounter.com/count/OELr/bg_FFFFFF/txt_000000/border_CCCCCC/columns_2/maxflags_10/viewers_0/labels_0/pageviews_0/flags_0/percent_0/" alt="Flag Counter">
     </a>
   </footer>
+  <button class="back-to-top" type="button" aria-label="Back to top" title="Back to top" hidden>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 13l6-6 6 6M12 7v12"/></svg>
+  </button>
+  <dialog class="bibtex-dialog" aria-labelledby="bibtex-dialog-title">
+    <form method="dialog">
+      <h3 id="bibtex-dialog-title">BibTeX citation</h3>
+      <p>Select and copy the citation below.</p>
+      <textarea aria-label="BibTeX citation" readonly rows="9"></textarea>
+      <button type="submit">Close</button>
+    </form>
+  </dialog>
+  <span class="sr-only" id="citation-status" role="status" aria-live="polite"></span>
   <script>
     const navigationToggle = document.querySelector('.nav-toggle');
     const mainNavigation = document.querySelector('#main-nav');
+    const mobileNavigation = window.matchMedia('(max-width: 760px)');
+    function setNavigationExpanded(expanded) {
+      navigationToggle.setAttribute('aria-expanded', String(expanded));
+      mainNavigation.inert = mobileNavigation.matches && !expanded;
+    }
+    mobileNavigation.addEventListener('change', () => setNavigationExpanded(false));
+    setNavigationExpanded(false);
     navigationToggle.addEventListener('click', () => {
-      navigationToggle.setAttribute('aria-expanded', String(navigationToggle.getAttribute('aria-expanded') !== 'true'));
+      setNavigationExpanded(navigationToggle.getAttribute('aria-expanded') !== 'true');
     });
     mainNavigation.addEventListener('click', event => {
-      if (event.target.closest('a')) navigationToggle.setAttribute('aria-expanded', 'false');
+      if (event.target.closest('a')) setNavigationExpanded(false);
     });
     document.addEventListener('click', event => {
-      if (!event.target.closest('.site-header')) navigationToggle.setAttribute('aria-expanded', 'false');
+      if (!event.target.closest('.site-header')) setNavigationExpanded(false);
     });
     document.addEventListener('keydown', event => {
       if (event.key === 'Escape' && navigationToggle.getAttribute('aria-expanded') === 'true') {
-        navigationToggle.setAttribute('aria-expanded', 'false');
+        setNavigationExpanded(false);
         navigationToggle.focus();
       }
     });
@@ -125,8 +147,15 @@
     }
     const navigationLinks = [...mainNavigation.querySelectorAll('a')];
     const siteHeader = document.querySelector('.site-header');
+    const backToTop = document.querySelector('.back-to-top');
+    backToTop.hidden = false;
+    backToTop.addEventListener('click', () => {
+      siteHeader.querySelector('.site-name').focus({ preventScroll: true });
+      window.scrollTo({ top: 0, behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth' });
+    });
     function updateCurrentNavigation() {
       siteHeader.classList.toggle('is-scrolled', window.scrollY > 12);
+      backToTop.classList.toggle('is-visible', window.scrollY > Math.max(760, window.innerHeight * 1.15));
       const scrollRange = document.documentElement.scrollHeight - window.innerHeight;
       const readingProgress = scrollRange > 0 ? Math.min(100, Math.max(0, window.scrollY / scrollRange * 100)) : 0;
       siteHeader.style.setProperty('--reading-progress', readingProgress + '%');
@@ -161,6 +190,7 @@
         const atEnd = newsContent.scrollTop >= scrollRange - 2;
         newsHint.hidden = scrollRange <= 2;
         newsContent.parentElement.classList.toggle('has-more', scrollRange > 2 && !atEnd);
+        newsContent.parentElement.classList.toggle('has-previous', newsContent.scrollTop > 2);
         newsHint.classList.toggle('at-end', atEnd);
         newsHint.querySelector('span').textContent = atEnd ? 'Back to latest' : 'More news';
       }
@@ -174,6 +204,50 @@
       document.fonts.ready.then(updateNewsHint);
       updateNewsHint();
     }
+    const citationStatus = document.querySelector('#citation-status');
+    const citationDialog = document.querySelector('.bibtex-dialog');
+    const citationTimers = new WeakMap();
+    async function copyCitation(button) {
+      const citation = button.dataset.bibtex;
+      let copied = false;
+      try {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          await navigator.clipboard.writeText(citation);
+          copied = true;
+        }
+      } catch (_) {}
+      if (!copied) {
+        const field = document.createElement('textarea');
+        field.value = citation;
+        field.setAttribute('readonly', '');
+        field.style.cssText = 'position:fixed;left:-9999px;top:0';
+        document.body.append(field);
+        field.select();
+        try { copied = document.execCommand('copy'); } catch (_) {}
+        field.remove();
+        button.focus({ preventScroll: true });
+      }
+      if (!copied) {
+        const field = citationDialog.querySelector('textarea');
+        field.value = citation;
+        citationDialog.showModal();
+        field.focus();
+        field.select();
+        return;
+      }
+      button.classList.add('is-copied');
+      button.querySelector('span').textContent = 'Copied!';
+      citationStatus.textContent = 'BibTeX citation copied.';
+      clearTimeout(citationTimers.get(button));
+      citationTimers.set(button, setTimeout(() => {
+        button.classList.remove('is-copied');
+        button.querySelector('span').textContent = 'BibTeX';
+      }, 1800));
+    }
+    document.querySelectorAll('.bibtex-copy').forEach(button => {
+      button.hidden = false;
+      button.addEventListener('click', () => copyCitation(button));
+    });
     const publicationFilter = document.querySelector('.publication-filter');
     if (publicationFilter) {
       const buttons = [...publicationFilter.querySelectorAll('button')];
@@ -192,11 +266,24 @@
       }
       updatePublicationCounts();
       publicationFilter.hidden = false;
+      function positionFilterIndicator() {
+        const active = buttons.find(button => button.getAttribute('aria-pressed') === 'true');
+        if (!active) return;
+        publicationFilter.style.setProperty('--filter-x', active.offsetLeft + 'px');
+        publicationFilter.style.setProperty('--filter-width', active.offsetWidth + 'px');
+      }
+      positionFilterIndicator();
+      document.fonts.ready.then(positionFilterIndicator);
+      const filterObserver = new ResizeObserver(positionFilterIndicator);
+      buttons.forEach(button => filterObserver.observe(button));
+      filterObserver.observe(publicationFilter);
+      requestAnimationFrame(() => publicationFilter.classList.add('indicator-ready'));
       publicationFilter.addEventListener('click', event => {
         const button = event.target.closest('button[data-filter]');
         if (!button) return;
         const selectedOnly = button.dataset.filter === 'selected';
         buttons.forEach(item => item.setAttribute('aria-pressed', String(item === button)));
+        positionFilterIndicator();
         papers.forEach(paper => { paper.hidden = selectedOnly && paper.dataset.selected !== 'true'; });
         updatePublicationCounts();
         updateCurrentNavigation();

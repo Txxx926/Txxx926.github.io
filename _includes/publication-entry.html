@@ -13,7 +13,7 @@
       {% if paper.arxiv %}<a href="{{ paper.arxiv }}">arXiv</a>{% endif %}
       {% if paper.code %}<a href="{{ paper.code }}">Code</a>{% endif %}
       {% if paper.page %}<a href="{{ paper.page }}">Project Page</a>{% endif %}
-      {% if paper.bibtex %}<a href="{{ paper.bibtex }}">BibTeX</a>{% endif %}
+      {% if paper.citation_key %}{% include bibtex.html %}{% elsif paper.bibtex %}<a href="{{ paper.bibtex }}">BibTeX</a>{% endif %}
       {% if paper.notes %}<span class="paper-note">{{ paper.notes }}</span>{% endif %}
       {% if paper.others %}{{ paper.others }}{% endif %}
     </div>

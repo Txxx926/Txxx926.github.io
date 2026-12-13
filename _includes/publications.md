@@ -9,8 +9,7 @@
   </div>
   {% assign preprint_years = site.data.publications.main | where: 'preprint', true | group_by: 'year' | sort: 'name' | reverse %}
   {% assign conference_papers = site.data.publications.main | where_exp: 'paper', 'paper.preprint != true' %}
-  {% assign first_author_years = conference_papers | where: 'first_author', true | group_by: 'year' | sort: 'name' | reverse %}
-  {% assign coauthor_years = conference_papers | where_exp: 'paper', 'paper.first_author != true' | group_by: 'year' | sort: 'name' | reverse %}
+  {% assign conference_years = conference_papers | group_by: 'year' | sort: 'name' | reverse %}
   {% if preprint_years.size > 0 %}
     <details class="publication-details" open>
       <summary class="publication-group">
@@ -33,13 +32,11 @@
         <svg class="group-chevron" viewBox="0 0 20 20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 7 5 5 5-5"/></svg>
       </summary>
     <ol class="paper-list">
-      {% for year in first_author_years %}
-        {% for paper in year.items %}
-          {% include publication-entry.html paper=paper %}
-        {% endfor %}
-      {% endfor %}
-      {% for year in coauthor_years %}
-        {% for paper in year.items %}
+      {% for year in conference_years %}
+        {% assign first_author_papers = year.items | where: 'first_author', true %}
+        {% assign coauthor_papers = year.items | where_exp: 'paper', 'paper.first_author != true' %}
+        {% assign year_papers = first_author_papers | concat: coauthor_papers %}
+        {% for paper in year_papers %}
           {% include publication-entry.html paper=paper %}
         {% endfor %}
       {% endfor %}

@@ -1,5 +1,17 @@
 main:
+  - title: "Clasp: Communication-Layer Address-Stable Pooling for Colocated RL Post-Training"
+    citation_key: liu2026clasp
+    authors: "Ziqian Liu, Xuan Zhang, Zhaoyi Li, Qihang Liu, Junhao Yang, Jingyuan Wang, Haoran Zhao, Jinzhu Wang, Hao Lu, Mingzhuo Chen, Xin Zhang, Yinben Xia, Xiang Li, Quan Wen, Zekun He, Yachen Wang, Xianneng Zou, Yibo Huang, <u><strong>Xin Tan</strong></u>, Yiming Qiu"
+    conference: "arXiv preprint, 2026."
+    arxiv: https://arxiv.org/pdf/2612.14743
+    conference_short: ArXiv'26
+    year: 2026
+    type: conference
+    preprint: true
+    selected: true
+
   - title: "Affix Cache for Diffusion Large Language Models"
+    citation_key: liang2026affix
     authors: "Kaihua Liang, An Zhong, <u><strong>Xin Tan</strong></u>, Zafar Ayyub Qazi, Hong Xu, Jian Weng, Marco Canini"
     conference: "arXiv preprint, 2026."
     arxiv: https://arxiv.org/abs/2608.26140
@@ -9,17 +21,19 @@ main:
     preprint: true
     selected: true
 
-  - title: "Libra: Efficient Resource Management for Agentic RL Post-Training"
-    authors: "Kaiwen Chen, <u><strong>Xin Tan</strong></u>, Jingzong Li, Hong Xu"
-    conference: "arXiv preprint, 2026."
+  - title: "Monza: Causality-Guided Scheduling and Resource Coordination for Agentic RL Post-Training"
+    citation_key: chen2027monza
+    citation_venue: "24th USENIX Symposium on Networked Systems Design and Implementation (NSDI 27)"
+    authors: "Kaiwen Chen, <u><strong>Xin Tan</strong></u>, Jingzong Li, Zhi Zhou, Cen Li, Jiang Liu, Jie Meng, Jiazhi Jiang, Hong Xu"
+    conference: "24th USENIX Symposium on Networked Systems Design and Implementation <strong>(NSDI)</strong>, 2027."
     arxiv: https://arxiv.org/pdf/2606.03077
-    conference_short: ArXiv'26
-    year: 2026
+    conference_short: NSDI'27
+    year: 2027
     type: conference
-    preprint: true
     selected: true
-    
+
   - title: "Frontier: Towards Comprehensive and Accurate LLM Inference Simulation"
+    citation_key: feng2026frontier
     authors: "Yicheng Feng, <u><strong>Xin Tan</strong></u>, Yangtao Deng, Yimin Jiang, Yibo Zhu, Hong Xu"
     conference: "arXiv preprint, 2026."
     arxiv: https://arxiv.org/abs/2605.21312
@@ -31,6 +45,8 @@ main:
     selected: true
     
   - title: "Dynamic Compute and Network Orchestration for Disaggregated RL"
+    citation_key: tan2026dynamic
+    citation_venue: "Proceedings of the ACM SIGCOMM Conference"
     first_author: true
     selected: true
     authors: "<u><strong>Xin Tan</strong></u>, Yicheng Feng, Yu Zhou, Yimin Jiang, Yibo Zhu, Hong Xu"
@@ -41,6 +57,8 @@ main:
     type: conference
 
   - title: "DSV: Exploiting Dynamic Sparsity to Accelerate Large-Scale Video DiT Training"
+    citation_key: tan2026dsv
+    citation_venue: "Proceedings of the ACM International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)"
     first_author: true
     selected: true
     authors: "<u><strong>Xin Tan</strong></u>, Yuetao Chen, Yimin Jiang, Xing Chen, Kun Yan, Nan Duan, Yibo Zhu, Daxin Jiang, Hong Xu"
@@ -56,6 +74,8 @@ main:
     type: conference
     
   - title: "Towards End-to-End Optimization of LLM-based Applications with Ayo"
+    citation_key: tan2025ayo
+    citation_venue: "Proceedings of the ACM International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)"
     first_author: true
     selected: true
     authors: "<u><strong>Xin Tan</strong></u>, Yimin Jiang, Yitao Yang, Hong Xu"
@@ -69,6 +89,8 @@ main:
     type: conference
 
   - title: "RFabric: A Reconfigurable Network for the Rhythms of Disaggregated RL"
+    citation_key: tan2025rfabric
+    citation_venue: "Frontier AI Systems Workshop (FAISys)"
     first_author: true
     selected: true
     authors: "<u><strong>Xin Tan</strong></u>, Yicheng Feng, Yu Zhou, Yimin Jiang, Yibo Zhu, Hong Xu"
@@ -80,6 +102,8 @@ main:
     pdf: https://www.dropbox.com/scl/fo/oylca94tenkqrp3jb0syw/AGMkRE0OpPyCOsJGK6o-MsM?e=2&preview=faisys25-final16.pdf&rlkey=0wage9ssu9mxelrmly2k2uefl&dl=0
 
   - title: "Arlo: Serving Transformer-based Language Models with Dynamic Input Lengths"
+    citation_key: tan2024arlo
+    citation_venue: "Proceedings of the ACM International Conference on Parallel Processing (ICPP)"
     first_author: true
     selected: true
     authors: "<u><strong>Xin Tan</strong></u>, Jiamin Li, Yitao Yang, Jingzong Li, Hong Xu"
@@ -91,6 +115,8 @@ main:
     type: conference
 
   - title: "FOCUS: DLLMs Know How to Tame Their Compute Bound"
+    citation_key: liang2026focus
+    citation_venue: "Proceedings of the 43rd International Conference on Machine Learning (ICML)"
     authors: "Kaihua Liang, <u><strong>Xin Tan</strong></u>, An Zhong, Hong Xu, Marco Canini"
     conference: "Forty-third International Conference on Machine Learning (<strong>ICML</strong>), 2026"
     arxiv: https://arxiv.org/abs/2601.23278
@@ -102,6 +128,8 @@ main:
 
 
   - title: "MemShare: Memory Efficient Inference for Large Reasoning Models through KV Cache Reuse"
+    citation_key: chen2026memshare
+    citation_venue: "IEEE/ACM International Symposium on Quality of Service (IWQoS)"
     authors: "Kaiwen Chen, <u><strong>Xin Tan</strong></u>, Minchen Yu, Jingzong Li, Hong Xu"
     conference: "IEEE/ACM International Symposium on Quality of Service (<strong>IWQoS</strong>), 2026"
     arxiv: https://arxiv.org/abs/2507.21433?
@@ -111,6 +139,8 @@ main:
 
 
   - title: "Frontier: Simulating the Next Generation of LLM Inference Systems"
+    citation_key: feng2025frontier
+    citation_venue: "SOSP Workshop on Practical Adoption Challenges of ML for Systems (PACMI)"
     authors: "Yicheng Feng, <u><strong>Xin Tan</strong></u>, Kin Hang Sew, Yimin Jiang, Yibo Zhu, Hong Xu"
     conference: "SOSP Workshop on Practical Adoption Challenges of ML for Systems (<strong>PACMI</strong>), 2025"
     arxiv: https://www.arxiv.org/abs/2508.03148
