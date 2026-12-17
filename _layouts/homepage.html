@@ -258,13 +258,13 @@
         button.textContent += ' (' + count + ')';
       });
       const publicationGroups = [...document.querySelectorAll('.publication-details')];
+      const conferenceFilterLabel = document.querySelector('.conference-filter-label');
       function updatePublicationCounts() {
         publicationGroups.forEach(group => {
           const count = [...group.querySelectorAll('.paper-entry')].filter(paper => !paper.hidden).length;
           group.querySelector('.publication-count').textContent = '(' + count + ')';
         });
       }
-      updatePublicationCounts();
       publicationFilter.hidden = false;
       function positionFilterIndicator() {
         const active = buttons.find(button => button.getAttribute('aria-pressed') === 'true');
@@ -272,7 +272,16 @@
         publicationFilter.style.setProperty('--filter-x', active.offsetLeft + 'px');
         publicationFilter.style.setProperty('--filter-width', active.offsetWidth + 'px');
       }
-      positionFilterIndicator();
+      function applyPublicationFilter(button) {
+        const selectedOnly = button.dataset.filter === 'selected';
+        if (conferenceFilterLabel) conferenceFilterLabel.textContent = selectedOnly ? 'Selected ' : 'All ';
+        buttons.forEach(item => item.setAttribute('aria-pressed', String(item === button)));
+        papers.forEach(paper => { paper.hidden = selectedOnly && paper.dataset.selected !== 'true'; });
+        updatePublicationCounts();
+        positionFilterIndicator();
+        updateCurrentNavigation();
+      }
+      applyPublicationFilter(publicationFilter.querySelector('[aria-pressed="true"]'));
       document.fonts.ready.then(positionFilterIndicator);
       const filterObserver = new ResizeObserver(positionFilterIndicator);
       buttons.forEach(button => filterObserver.observe(button));
@@ -280,13 +289,7 @@
       requestAnimationFrame(() => publicationFilter.classList.add('indicator-ready'));
       publicationFilter.addEventListener('click', event => {
         const button = event.target.closest('button[data-filter]');
-        if (!button) return;
-        const selectedOnly = button.dataset.filter === 'selected';
-        buttons.forEach(item => item.setAttribute('aria-pressed', String(item === button)));
-        positionFilterIndicator();
-        papers.forEach(paper => { paper.hidden = selectedOnly && paper.dataset.selected !== 'true'; });
-        updatePublicationCounts();
-        updateCurrentNavigation();
+        if (button) applyPublicationFilter(button);
       });
     }
   </script>

@@ -2,8 +2,8 @@
   <div class="section-heading">
     <h2 id="publications-title">Publications</h2>
     <div class="publication-filter" role="group" aria-label="Filter publications" hidden>
-      <button type="button" data-filter="all" aria-pressed="true">All</button>
-      <button type="button" data-filter="selected" aria-pressed="false">Selected</button>
+      <button type="button" data-filter="all" aria-pressed="false">All</button>
+      <button type="button" data-filter="selected" aria-pressed="true">Selected</button>
     </div>
     {% if site.google_scholar %}<a class="section-link" href="{{ site.google_scholar }}">Google Scholar <svg class="external-arrow" viewBox="0 0 20 20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M5 15 15 5M6 5h9v9"/></svg></a>{% endif %}
   </div>
@@ -28,7 +28,7 @@
   {% if conference_papers.size > 0 %}
     <details class="publication-details" open>
       <summary class="publication-group">
-        <span>Conferences &amp; Workshops <span class="publication-count"></span></span>
+        <span><span class="conference-filter-label"></span>Conferences &amp; Workshops <span class="publication-count"></span></span>
         <svg class="group-chevron" viewBox="0 0 20 20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 7 5 5 5-5"/></svg>
       </summary>
     <ol class="paper-list">

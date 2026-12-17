@@ -10,7 +10,7 @@ biography: |
   <section class="overview-section" id="research">
     <h2 id="research-interests">Research Interests</h2>
     <div class="overview-content" role="region" aria-labelledby="research-interests" tabindex="0">
-      <p>His research focuses on systems for machine learning (<strong>MLSys</strong>), with publications at <strong>SIGCOMM</strong>, <strong>ASPLOS</strong>, <strong>NSDI</strong>, <strong>ICML</strong>, and other systems and machine learning venues.</p>
+      <p>His research focuses on systems for machine learning (<strong>MLSys</strong>), with publications at <strong>SIGCOMM</strong>, <strong>ASPLOS</strong>, <strong>NSDI</strong>, <strong>ICML</strong>, <strong>ICLR</strong>, and other systems and machine learning venues.</p>
       <ul>
         <li><strong>Resource Scheduling</strong> — Efficient resource allocation and utilization in clusters.</li>
         <li><strong>ML Inference</strong> — Scalable, high-performance systems for serving inference requests.</li>
@@ -30,6 +30,7 @@ biography: |
     <div class="news-scroll-frame">
     <div class="overview-content" role="region" aria-labelledby="news-heading" tabindex="0">
       <ul class="news-list">
+        <li><time datetime="2026-12">Dec 2026</time><span><a href="https://arxiv.org/abs/2608.26140">Affix Cache</a> accepted to <a href="https://iclr.cc/Conferences/2027">ICLR ’27</a>.</span></li>
         <li><time datetime="2026-12">Dec 2026</time><span><a href="https://arxiv.org/pdf/2606.03077">Monza</a> accepted to USENIX <a href="https://www.usenix.org/conference/nsdi27/">NSDI ’27</a>.</span></li>
         <li><time datetime="2026-06">Jun 2026</time><span>Successfully passed my PhD defense!</span></li>
         <li><time datetime="2026-05">May 2026</time><span><a href="https://arxiv.org/abs/2601.01209">Silverstone</a> accepted to ACM <a href="https://conferences.sigcomm.org/sigcomm/2026/">SIGCOMM ’26</a>.</span></li>

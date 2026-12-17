@@ -10,17 +10,6 @@ main:
     preprint: true
     selected: true
 
-  - title: "Affix Cache for Diffusion Large Language Models"
-    citation_key: liang2026affix
-    authors: "Kaihua Liang, An Zhong, <u><strong>Xin Tan</strong></u>, Zafar Ayyub Qazi, Hong Xu, Jian Weng, Marco Canini"
-    conference: "arXiv preprint, 2026."
-    arxiv: https://arxiv.org/abs/2608.26140
-    conference_short: ArXiv'26
-    year: 2026
-    type: conference
-    preprint: true
-    selected: true
-
   - title: "Monza: Causality-Guided Scheduling and Resource Coordination for Agentic RL Post-Training"
     citation_key: chen2027monza
     citation_venue: "24th USENIX Symposium on Networked Systems Design and Implementation (NSDI 27)"
@@ -31,6 +20,16 @@ main:
     year: 2027
     type: conference
     selected: true
+
+  - title: "Affix Cache for Diffusion Large Language Models"
+    citation_key: liang2027affix
+    citation_venue: "15th International Conference on Learning Representations (ICLR)"
+    authors: "Kaihua Liang, An Zhong, <u><strong>Xin Tan</strong></u>, Zafar Ayyub Qazi, Hong Xu, Jian Weng, Marco Canini"
+    conference: "15th International Conference on Learning Representations <strong>(ICLR)</strong>, 2027."
+    arxiv: https://arxiv.org/abs/2608.26140
+    conference_short: ICLR'27
+    year: 2027
+    type: conference
 
   - title: "Frontier: Towards Comprehensive and Accurate LLM Inference Simulation"
     citation_key: feng2026frontier
@@ -92,7 +91,6 @@ main:
     citation_key: tan2025rfabric
     citation_venue: "Frontier AI Systems Workshop (FAISys)"
     first_author: true
-    selected: true
     authors: "<u><strong>Xin Tan</strong></u>, Yicheng Feng, Yu Zhou, Yimin Jiang, Yibo Zhu, Hong Xu"
     conference: "The 1st Frontier AI Systems Workshop (<strong>FAISys</strong>), 2025"
     image: ./assets/img/rfabric.png
