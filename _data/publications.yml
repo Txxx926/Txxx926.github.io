@@ -1,6 +1,13 @@
 main:
   - title: "Clasp: Communication-Layer Address-Stable Pooling for Colocated RL Post-Training"
-    citation_key: liu2026clasp
+    citation_bibtex: |
+      @article{liu2026claspcommunicationlayeraddressstablepooling,
+        title={{Clasp: Communication-Layer Address-Stable Pooling for Colocated RL Post-Training}},
+        author={Ziqian Liu and Xuan Zhang and Zhaoyi Li and Qihang Liu and Junhao Yang and Jingyuan Wang and Haoran Zhao and Jinzhu Wang and Hao Lu and Mingzhuo Chen and Xin Zhang and Yinben Xia and Xiang Li and Quan Wen and Zekun He and Yachen Wang and Xianneng Zou and Yibo Huang and Xin Tan and Yiming Qiu},
+        journal={arXiv preprint arXiv:2612.14743},
+        year={2026},
+        url={https://arxiv.org/abs/2612.14743}
+      }
     authors: "Ziqian Liu, Xuan Zhang, Zhaoyi Li, Qihang Liu, Junhao Yang, Jingyuan Wang, Haoran Zhao, Jinzhu Wang, Hao Lu, Mingzhuo Chen, Xin Zhang, Yinben Xia, Xiang Li, Quan Wen, Zekun He, Yachen Wang, Xianneng Zou, Yibo Huang, <u><strong>Xin Tan</strong></u>, Yiming Qiu"
     conference: "arXiv preprint, 2026."
     arxiv: https://arxiv.org/pdf/2612.14743
@@ -11,8 +18,14 @@ main:
     selected: true
 
   - title: "Monza: Causality-Guided Scheduling and Resource Coordination for Agentic RL Post-Training"
-    citation_key: chen2027monza
-    citation_venue: "24th USENIX Symposium on Networked Systems Design and Implementation (NSDI 27)"
+    citation_bibtex: |
+      @article{chen2026libraefficientresourcemanagement,
+        title={{Libra: Efficient Resource Management for Agentic RL Post-Training}},
+        author={Kaiwen Chen and Xin Tan and Jingzong Li and Zhi Zhou and Cen Li and Jiang Liu and Meng Jie and Jiazhi Jiang and Hong Xu},
+        journal={arXiv preprint arXiv:2606.03077},
+        year={2026},
+        url={https://arxiv.org/abs/2606.03077}
+      }
     authors: "Kaiwen Chen, <u><strong>Xin Tan</strong></u>, Jingzong Li, Zhi Zhou, Cen Li, Jiang Liu, Jie Meng, Jiazhi Jiang, Hong Xu"
     conference: "24th USENIX Symposium on Networked Systems Design and Implementation <strong>(NSDI)</strong>, 2027."
     arxiv: https://arxiv.org/pdf/2606.03077
@@ -22,8 +35,14 @@ main:
     selected: true
 
   - title: "Affix Cache for Diffusion Large Language Models"
-    citation_key: liang2027affix
-    citation_venue: "15th International Conference on Learning Representations (ICLR)"
+    citation_bibtex: |
+      @article{liang2026affixcachediffusionlarge,
+        title={{Affix Cache for Diffusion Large Language Models}},
+        author={Kaihua Liang and An Zhong and Xin Tan and Zafar Ayyub Qazi and Hong Xu and Jian Weng and Marco Canini},
+        journal={arXiv preprint arXiv:2608.26140},
+        year={2026},
+        url={https://arxiv.org/abs/2608.26140}
+      }
     authors: "Kaihua Liang, An Zhong, <u><strong>Xin Tan</strong></u>, Zafar Ayyub Qazi, Hong Xu, Jian Weng, Marco Canini"
     conference: "15th International Conference on Learning Representations <strong>(ICLR)</strong>, 2027."
     arxiv: https://arxiv.org/abs/2608.26140
@@ -32,7 +51,14 @@ main:
     type: conference
 
   - title: "Frontier: Towards Comprehensive and Accurate LLM Inference Simulation"
-    citation_key: feng2026frontier
+    citation_bibtex: |
+      @article{feng2026frontiercomprehensiveaccuratellm,
+        title={{Frontier: Towards Comprehensive and Accurate LLM Inference Simulation}},
+        author={Yicheng Feng and Xin Tan and Yangtao Deng and Yimin Jiang and Yibo Zhu and Hong Xu},
+        journal={arXiv preprint arXiv:2605.21312},
+        year={2026},
+        url={https://arxiv.org/abs/2605.21312}
+      }
     authors: "Yicheng Feng, <u><strong>Xin Tan</strong></u>, Yangtao Deng, Yimin Jiang, Yibo Zhu, Hong Xu"
     conference: "arXiv preprint, 2026."
     arxiv: https://arxiv.org/abs/2605.21312
@@ -44,8 +70,20 @@ main:
     selected: true
     
   - title: "Dynamic Compute and Network Orchestration for Disaggregated RL"
-    citation_key: tan2026dynamic
-    citation_venue: "Proceedings of the ACM SIGCOMM Conference"
+    citation_bibtex: |
+      @inproceedings{tan2026dynamic,
+        series={SIGCOMM ’26},
+        title={{Dynamic Compute and Network Orchestration for Disaggregated RL}},
+        url={https://doi.org/10.1145/3789240.3829124},
+        doi={10.1145/3789240.3829124},
+        booktitle={Proceedings of the ACM SIGCOMM 2026 Conference},
+        publisher={ACM},
+        author={Tan, Xin and Feng, Yicheng and Zhou, Yu and Jiang, Yimin and Zhu, Yibo and Xu, Hong},
+        year={2026},
+        month=aug,
+        pages={1109--1126},
+        collection={SIGCOMM ’26}
+      }
     first_author: true
     selected: true
     authors: "<u><strong>Xin Tan</strong></u>, Yicheng Feng, Yu Zhou, Yimin Jiang, Yibo Zhu, Hong Xu"
@@ -56,8 +94,18 @@ main:
     type: conference
 
   - title: "DSV: Exploiting Dynamic Sparsity to Accelerate Large-Scale Video DiT Training"
-    citation_key: tan2026dsv
-    citation_venue: "Proceedings of the ACM International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)"
+    citation_bibtex: |
+      @inproceedings{tan2026dsv,
+        title={{Dynamic Sparsity in Large-Scale Video DiT Training}},
+        url={https://doi.org/10.1145/3760250.3762216},
+        doi={10.1145/3760250.3762216},
+        booktitle={Proceedings of the 31st ACM International Conference on Architectural Support for Programming Languages and Operating Systems, Volume 1},
+        publisher={ACM},
+        author={Tan, Xin and Chen, Yuetao and Jiang, Yimin and Chen, Xing and Yan, Kun and Duan, Nan and Zhu, Yibo and Jiang, Daxin and Xu, Hong},
+        year={2025},
+        month=dec,
+        pages={101--116}
+      }
     first_author: true
     selected: true
     authors: "<u><strong>Xin Tan</strong></u>, Yuetao Chen, Yimin Jiang, Xing Chen, Kun Yan, Nan Duan, Yibo Zhu, Daxin Jiang, Hong Xu"
@@ -73,8 +121,20 @@ main:
     type: conference
     
   - title: "Towards End-to-End Optimization of LLM-based Applications with Ayo"
-    citation_key: tan2025ayo
-    citation_venue: "Proceedings of the ACM International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)"
+    citation_bibtex: |
+      @inproceedings{tan2025ayo,
+        series={ASPLOS ’25},
+        title={{Towards End-to-End Optimization of LLM-based Applications with Ayo}},
+        url={https://doi.org/10.1145/3676641.3716278},
+        doi={10.1145/3676641.3716278},
+        booktitle={Proceedings of the 30th ACM International Conference on Architectural Support for Programming Languages and Operating Systems, Volume 2},
+        publisher={ACM},
+        author={Tan, Xin and Jiang, Yimin and Yang, Yitao and Xu, Hong},
+        year={2025},
+        month=mar,
+        pages={1302--1316},
+        collection={ASPLOS ’25}
+      }
     first_author: true
     selected: true
     authors: "<u><strong>Xin Tan</strong></u>, Yimin Jiang, Yitao Yang, Hong Xu"
@@ -88,8 +148,14 @@ main:
     type: conference
 
   - title: "RFabric: A Reconfigurable Network for the Rhythms of Disaggregated RL"
-    citation_key: tan2025rfabric
-    citation_venue: "Frontier AI Systems Workshop (FAISys)"
+    citation_bibtex: |
+      @misc{tan2025rfabric,
+        title = {{RFabric: A Reconfigurable Network for the Rhythms of Disaggregated RL}},
+        author = {Xin Tan and Yicheng Feng and Yu Zhou and Yimin Jiang and Yibo Zhu and Hong Xu},
+        year = {2025},
+        note = {Presented at the 1st Frontier AI Systems Workshop (FAISys)},
+        url = {https://henryhxu.github.io/share/xin-faisys25.pdf}
+      }
     first_author: true
     authors: "<u><strong>Xin Tan</strong></u>, Yicheng Feng, Yu Zhou, Yimin Jiang, Yibo Zhu, Hong Xu"
     conference: "The 1st Frontier AI Systems Workshop (<strong>FAISys</strong>), 2025"
@@ -100,8 +166,20 @@ main:
     pdf: https://www.dropbox.com/scl/fo/oylca94tenkqrp3jb0syw/AGMkRE0OpPyCOsJGK6o-MsM?e=2&preview=faisys25-final16.pdf&rlkey=0wage9ssu9mxelrmly2k2uefl&dl=0
 
   - title: "Arlo: Serving Transformer-based Language Models with Dynamic Input Lengths"
-    citation_key: tan2024arlo
-    citation_venue: "Proceedings of the ACM International Conference on Parallel Processing (ICPP)"
+    citation_bibtex: |
+      @inproceedings{tan2024arlo,
+        series={ICPP ’24},
+        title={{Arlo: Serving Transformer-based Language Models with Dynamic Input Lengths}},
+        url={https://doi.org/10.1145/3673038.3673124},
+        doi={10.1145/3673038.3673124},
+        booktitle={Proceedings of the 53rd International Conference on Parallel Processing},
+        publisher={ACM},
+        author={Tan, Xin and Li, Jiamin and Yang, Yitao and Li, Jingzong and Xu, Hong},
+        year={2024},
+        month=aug,
+        pages={367--376},
+        collection={ICPP ’24}
+      }
     first_author: true
     selected: true
     authors: "<u><strong>Xin Tan</strong></u>, Jiamin Li, Yitao Yang, Jingzong Li, Hong Xu"
@@ -113,8 +191,21 @@ main:
     type: conference
 
   - title: "FOCUS: DLLMs Know How to Tame Their Compute Bound"
-    citation_key: liang2026focus
-    citation_venue: "Proceedings of the 43rd International Conference on Machine Learning (ICML)"
+    citation_bibtex: |
+      @InProceedings{pmlr-v306-liang26v,
+        title =    {{FOCUS}: {DLLM}s Know How to Tame Their Compute Bound},
+        author =       {Liang, Kaihua and Tan, Xin and Zhong, An and Xu, Hong and Canini, Marco},
+        booktitle =    {Proceedings of the 43rd International Conference on Machine Learning},
+        pages =    {73546--73571},
+        year =   {2026},
+        editor =   {Zhang, Tong and Dudik, Miroslav and Jaggi, Martin and Agarwal, Alekh and Li, Sharon and Schuurmans, Dale and Zhu, Jerry and Berkenkamp, Felix and Dong, Hanze and Bietti, Alberto},
+        volume =   {306},
+        series =   {Proceedings of Machine Learning Research},
+        month =    {06--11 Jul},
+        publisher =    {PMLR},
+        pdf =    {https://raw.githubusercontent.com/mlresearch/v306/main/assets/liang26v/liang26v.pdf},
+        url =    {https://proceedings.mlr.press/v306/liang26v.html}
+      }
     authors: "Kaihua Liang, <u><strong>Xin Tan</strong></u>, An Zhong, Hong Xu, Marco Canini"
     conference: "Forty-third International Conference on Machine Learning (<strong>ICML</strong>), 2026"
     arxiv: https://arxiv.org/abs/2601.23278
@@ -126,8 +217,18 @@ main:
 
 
   - title: "MemShare: Memory Efficient Inference for Large Reasoning Models through KV Cache Reuse"
-    citation_key: chen2026memshare
-    citation_venue: "IEEE/ACM International Symposium on Quality of Service (IWQoS)"
+    citation_bibtex: |
+      @inproceedings{chen2026memshare,
+        title={{ReasonCache: Accelerating Large Reasoning Model Serving through KV Cache Sharing}},
+        url={https://doi.org/10.1109/IWQOS70441.2026.11661075},
+        doi={10.1109/iwqos70441.2026.11661075},
+        booktitle={2026 IEEE/ACM International Symposium on Quality of Service (IWQoS)},
+        publisher={IEEE},
+        author={Chen, Kaiwen and Tan, Xin and Yu, Minchen and Li, Jingzong and Xu, Hong},
+        year={2026},
+        month=jun,
+        pages={1--6}
+      }
     authors: "Kaiwen Chen, <u><strong>Xin Tan</strong></u>, Minchen Yu, Jingzong Li, Hong Xu"
     conference: "IEEE/ACM International Symposium on Quality of Service (<strong>IWQoS</strong>), 2026"
     arxiv: https://arxiv.org/abs/2507.21433?
@@ -137,8 +238,20 @@ main:
 
 
   - title: "Frontier: Simulating the Next Generation of LLM Inference Systems"
-    citation_key: feng2025frontier
-    citation_venue: "SOSP Workshop on Practical Adoption Challenges of ML for Systems (PACMI)"
+    citation_bibtex: |
+      @inproceedings{feng2025frontier,
+        series={SOSP ’25},
+        title={{Frontier: Simulating the Next Generation of LLM Inference Systems}},
+        url={https://doi.org/10.1145/3766882.3767173},
+        doi={10.1145/3766882.3767173},
+        booktitle={Proceedings of the 4th Workshop on Practical Adoption Challenges of ML for Systems},
+        publisher={ACM},
+        author={Feng, Yicheng and Tan, Xin and Sew, Kin Hang and Jiang, Yimin and Zhu, Yibo and Xu, Hong},
+        year={2025},
+        month=oct,
+        pages={25--30},
+        collection={SOSP ’25}
+      }
     authors: "Yicheng Feng, <u><strong>Xin Tan</strong></u>, Kin Hang Sew, Yimin Jiang, Yibo Zhu, Hong Xu"
     conference: "SOSP Workshop on Practical Adoption Challenges of ML for Systems (<strong>PACMI</strong>), 2025"
     arxiv: https://www.arxiv.org/abs/2508.03148

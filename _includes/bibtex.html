@@ -1,30 +1,3 @@
-{%- assign citation_authors = paper.authors | strip_html | replace: ', ', ' and ' -%}
-{%- assign citation_url = paper.pdf | default: paper.arxiv | default: paper.page -%}
-{%- assign citation_open = '{' -%}
-{%- if citation_url contains 'arxiv.org/' -%}
-  {%- assign citation_url = citation_url | split: '?' | first -%}
-{%- endif -%}
-{%- capture citation -%}
-{% if paper.preprint -%}
-@misc{ {{- paper.citation_key }},
-  title = { {{- citation_open }}{{ paper.title }}}},
-  author = { {{- citation_authors -}} },
-  year = { {{- paper.year -}} },
-  eprint = { {{- paper.arxiv | split: '/' | last | split: '?' | first -}} },
-  archivePrefix = {arXiv},
-  url = { {{- citation_url -}} }
-}
-{%- else -%}
-@inproceedings{ {{- paper.citation_key }},
-  title = { {{- citation_open }}{{ paper.title }}}},
-  author = { {{- citation_authors -}} },
-  booktitle = { {{- paper.citation_venue -}} },
-  year = { {{- paper.year -}} }{% if paper.pdf contains 'dl.acm.org/doi/' %},
-  doi = { {{- paper.pdf | split: '/doi/' | last | remove_first: 'pdf/' -}} }{% endif %}{% if citation_url %},
-  url = { {{- citation_url -}} }{% endif %}
-}
-{%- endif -%}
-{%- endcapture -%}
-<button class="bibtex-copy" type="button" hidden aria-label="Copy BibTeX for {{ paper.title | escape }}" data-bibtex="{{ citation | strip | escape }}">
+<button class="bibtex-copy" type="button" hidden aria-label="Copy BibTeX for {{ paper.title | escape }}" data-bibtex="{{ paper.citation_bibtex | strip | escape }}">
   <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="6" width="10" height="11" rx="1.5"/><path d="M13 6V4a1.5 1.5 0 0 0-1.5-1.5H4A1.5 1.5 0 0 0 2.5 4v9A1.5 1.5 0 0 0 4 14.5h2"/></svg><span>BibTeX</span>
 </button>
