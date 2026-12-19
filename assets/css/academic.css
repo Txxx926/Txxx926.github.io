@@ -186,7 +186,7 @@ h3 { font-size: 20px; font-weight: 600; line-height: 1.4; margin: 26px 0 10px; }
 .paper-authors { font-size: 18px; margin: 0 0 3px; line-height: 1.48; }
 .paper-authors u { color: var(--accent); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 2px; }
 .paper-conference { font-size: 16.5px; color: var(--muted); margin: 0 0 7px; line-height: 1.5; }
-.paper-conference strong { font-weight: 600; }
+.paper-conference strong { color: var(--accent); font-weight: 600; }
 .paper-links { display: flex; align-items: baseline; flex-wrap: wrap; column-gap: 15px; row-gap: 4px; font-size: 17px; line-height: 1.45; }
 .paper-links a { text-decoration: none; font-weight: 500; }
 .paper-links a:hover { text-decoration: underline; }
