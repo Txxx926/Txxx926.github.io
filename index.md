@@ -30,14 +30,14 @@ biography: |
     <div class="news-scroll-frame">
     <div class="overview-content" role="region" aria-labelledby="news-heading" tabindex="0">
       <ul class="news-list">
-        <li><time datetime="2026-12">Dec 2026</time><span><a href="https://arxiv.org/abs/2608.26140">Affix Cache</a> accepted to <a href="https://iclr.cc/Conferences/2027">ICLR ’27</a>.</span></li>
-        <li><time datetime="2026-12">Dec 2026</time><span><a href="https://arxiv.org/pdf/2606.03077">Monza</a> accepted to USENIX <a href="https://www.usenix.org/conference/nsdi27/">NSDI ’27</a>.</span></li>
+        <li><time datetime="2026-12">Dec 2026</time><span><a href="#affix-cache">Affix Cache</a> accepted to <a href="https://iclr.cc/Conferences/2027">ICLR ’27</a>.</span></li>
+        <li><time datetime="2026-12">Dec 2026</time><span><a href="#monza">Monza</a> accepted to USENIX <a href="https://www.usenix.org/conference/nsdi27/">NSDI ’27</a>.</span></li>
         <li><time datetime="2026-06">Jun 2026</time><span>Successfully passed my PhD defense!</span></li>
-        <li><time datetime="2026-05">May 2026</time><span><a href="https://arxiv.org/abs/2601.01209">Silverstone</a> accepted to ACM <a href="https://conferences.sigcomm.org/sigcomm/2026/">SIGCOMM ’26</a>.</span></li>
-        <li><time datetime="2026-04">Apr 2026</time><span><a href="https://proceedings.mlr.press/v306/liang26v.html">FOCUS</a> accepted to <a href="https://icml.cc/Conferences/2026">ICML ’26</a>.</span></li>
-        <li><time datetime="2025-06">Jun 2025</time><span><a href="https://arxiv.org/abs/2502.07590">DSV</a> accepted to ACM <a href="https://www.asplos-conference.org/asplos2026/">ASPLOS ’26</a>.</span></li>
-        <li><time datetime="2025-01">Jan 2025</time><span><a href="https://dl.acm.org/doi/10.1145/3676641.3716278">Ayo</a> accepted to ACM <a href="https://www.asplos-conference.org/asplos2025/">ASPLOS ’25</a>.</span></li>
-        <li><time datetime="2024-06">Jun 2024</time><span><a href="https://dl.acm.org/doi/10.1145/3673038.3673124">Arlo</a> accepted to ACM <a href="https://icpp2024.org/">ICPP ’24</a>.</span></li>
+        <li><time datetime="2026-05">May 2026</time><span><a href="#silverstone">Silverstone</a> accepted to ACM <a href="https://conferences.sigcomm.org/sigcomm/2026/">SIGCOMM ’26</a>.</span></li>
+        <li><time datetime="2026-04">Apr 2026</time><span><a href="#focus">FOCUS</a> accepted to <a href="https://icml.cc/Conferences/2026">ICML ’26</a>.</span></li>
+        <li><time datetime="2025-06">Jun 2025</time><span><a href="#dsv">DSV</a> accepted to ACM <a href="https://www.asplos-conference.org/asplos2026/">ASPLOS ’26</a>.</span></li>
+        <li><time datetime="2025-01">Jan 2025</time><span><a href="#ayo">Ayo</a> accepted to ACM <a href="https://www.asplos-conference.org/asplos2025/">ASPLOS ’25</a>.</span></li>
+        <li><time datetime="2024-06">Jun 2024</time><span><a href="#arlo">Arlo</a> accepted to ACM <a href="https://icpp2024.org/">ICPP ’24</a>.</span></li>
         <li><time datetime="2022-08">Aug 2022</time><span>Joined CUHK CSE as a PhD student.</span></li>
       </ul>
     </div>

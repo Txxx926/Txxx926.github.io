@@ -3,12 +3,12 @@
 <div class="experience-list">
   <div class="experience-entry">
     <img class="dots-studio-logo" src="{{ '/assets/img/logo-dots-studio.png' | relative_url }}" alt="" width="56" height="56">
-    <div><strong><a class="institution-link" href="https://studio.dots.ai/">Dots Studio (Xiaohongshu)</a></strong> <span class="entry-location"><span aria-hidden="true">· </span>Hangzhou</span><p>Full-time, Dots Infra Team (<strong>RedStar</strong> Program)</p></div>
+    <div><strong><a class="institution-link" href="https://studio.dots.ai/">Dots Studio (Xiaohongshu)</a></strong> <span class="entry-location"><span aria-hidden="true">· </span>Hangzhou</span><p>Full-time, Dots Infra Team (<strong>RedStar</strong>&nbsp;Program)</p></div>
     <span class="entry-date entry-current">Present</span>
   </div>
   <div class="experience-entry">
     <img class="qwen-logo" src="{{ '/assets/img/logo-qwen.svg' | relative_url }}" alt="" width="56" height="56">
-    <div><strong><a class="institution-link" href="https://qwen.ai/">Tongyi Qwen</a></strong> <span class="entry-location"><span aria-hidden="true">· </span>Hangzhou</span><p>R&amp;D Intern, RL Infrastructure Team (<strong>AliStar</strong> Program)</p></div>
+    <div><strong><a class="institution-link" href="https://qwen.ai/">Tongyi Qwen</a></strong> <span class="entry-location"><span aria-hidden="true">· </span>Hangzhou</span><p>R&amp;D Intern, RL Infrastructure Team (<strong>AliStar</strong>&nbsp;Program)</p></div>
     <span class="entry-date">Jun 2026 – Aug 2026</span>
   </div>
   <div class="experience-entry">

@@ -187,9 +187,10 @@
     if (newsContent && newsHint) {
       function updateNewsHint() {
         const scrollRange = newsContent.scrollHeight - newsContent.clientHeight;
-        const atEnd = newsContent.scrollTop >= scrollRange - 2;
+        const remaining = scrollRange - newsContent.scrollTop;
+        const atEnd = remaining <= 2;
         newsHint.hidden = scrollRange <= 2;
-        newsContent.parentElement.classList.toggle('has-more', scrollRange > 2 && !atEnd);
+        newsContent.parentElement.style.setProperty('--news-fade', atEnd || scrollRange <= 2 ? 0 : Math.min(1, remaining / 28));
         newsContent.parentElement.classList.toggle('has-previous', newsContent.scrollTop > 2);
         newsHint.classList.toggle('at-end', atEnd);
         newsHint.querySelector('span').textContent = atEnd ? 'Back to latest' : 'More news';
@@ -281,7 +282,23 @@
         positionFilterIndicator();
         updateCurrentNavigation();
       }
+      function revealLinkedPaper(behavior = 'auto') {
+        const paper = document.getElementById(location.hash.slice(1));
+        if (!paper?.classList.contains('paper-entry')) return;
+        if (paper.hidden) applyPublicationFilter(publicationFilter.querySelector('[data-filter="all"]'));
+        paper.closest('details').open = true;
+        paper.scrollIntoView({ block: 'start', behavior });
+      }
       applyPublicationFilter(publicationFilter.querySelector('[aria-pressed="true"]'));
+      window.addEventListener('hashchange', () => revealLinkedPaper());
+      // A repeated link does not fire hashchange, even if the group was closed.
+      document.addEventListener('click', event => {
+        const link = event.target.closest('.news-list a[href^="#"], .paper-anchor');
+        if (link && link.hash === location.hash && !event.metaKey && !event.ctrlKey && !event.shiftKey && !event.altKey) {
+          revealLinkedPaper();
+        }
+      });
+      revealLinkedPaper('instant');
       document.fonts.ready.then(positionFilterIndicator);
       const filterObserver = new ResizeObserver(positionFilterIndicator);
       buttons.forEach(button => filterObserver.observe(button));

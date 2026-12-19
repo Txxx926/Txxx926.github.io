@@ -1,12 +1,17 @@
 {% assign paper = include.paper %}
 {% assign primary_link = paper.pdf | default: paper.arxiv | default: paper.page %}
-<li class="paper-entry" data-selected="{{ paper.selected | default: false }}">
+{% assign paper_id = paper.slug | default: paper.title | slugify %}
+<li class="paper-entry" id="{{ paper_id }}" data-selected="{{ paper.selected | default: false }}">
   <div class="paper-venue">{{ paper.conference_short }}</div>
+  <a class="paper-anchor" href="#{{ paper_id }}" aria-label="Permalink to {{ paper.title | escape }}" title="Permalink">
+    <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7 .1l3-3a5 5 0 0 0-7-7l-1.5 1.5M14 11a5 5 0 0 0-7-.1l-3 3a5 5 0 0 0 7 7l1.5-1.5"/></svg>
+  </a>
   <div class="paper-details">
     <h4 class="paper-title">
       {% if primary_link %}<a href="{{ primary_link }}">{{ paper.title }}</a>{% else %}{{ paper.title }}{% endif %}
     </h4>
-    <p class="paper-authors">{{ paper.authors }}</p>
+    {% assign authors = paper.authors | split: ", " %}
+    <p class="paper-authors">{% for author in authors %}<span>{{ author }}</span>{% unless forloop.last %}, {% endunless %}{% endfor %}</p>
     <p class="paper-conference">{{ paper.conference }}</p>
     <div class="paper-links">
       {% if paper.pdf %}<a href="{{ paper.pdf }}">Paper</a>{% endif %}
