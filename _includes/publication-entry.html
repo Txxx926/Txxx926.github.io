@@ -10,7 +10,7 @@
     <p class="paper-conference">{{ paper.conference }}</p>
     <div class="paper-links">
       {% if paper.pdf %}<a href="{{ paper.pdf }}">Paper</a>{% endif %}
-      {% if paper.arxiv %}<a href="{{ paper.arxiv }}">arXiv</a>{% endif %}
+      {% if paper.arxiv %}<a href="{{ paper.arxiv }}">ArXiv</a>{% endif %}
       {% if paper.code %}<a href="{{ paper.code }}">Code</a>{% endif %}
       {% if paper.page %}<a href="{{ paper.page }}">Project Page</a>{% endif %}
       {% if paper.citation_bibtex %}{% include bibtex.html %}{% elsif paper.bibtex %}<a href="{{ paper.bibtex }}">BibTeX</a>{% endif %}
